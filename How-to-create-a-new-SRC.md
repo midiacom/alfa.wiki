@@ -1,4 +1,4 @@
-?## What is a SRC?
+## What is a SRC?
 
 A SRC is a docker virtual machine that knows how to get the data from the device. By default we have 3 SRC preinstalled. They are:
 
