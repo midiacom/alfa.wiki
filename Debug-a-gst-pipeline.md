@@ -1,0 +1,8 @@
+## To generate an image like the above image from the pipeline of your code you can follow the above steps.
+
+1 - export GST_DEBUG_DUMP_DOT_DIR=/tmp
+2 - inside your c code place this line before the command tha plays the pipeline GST_DEBUG_BIN_TO_DOT_FILE(GST_BIN(pipeline), GST_DEBUG_GRAPH_SHOW_VERBOSE, "pipeline");
+3 - Run the program 
+4 - Access the /tmp folder, should be a file called pipeline.dot
+5 - intall the xdot script and run xdot pipeline.dot
+
