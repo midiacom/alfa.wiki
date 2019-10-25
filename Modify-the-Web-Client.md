@@ -25,3 +25,9 @@ after that build again the docker-composer with
 ``` 
 docker-compose build
 ```
+
+or another way is run inside web-app
+
+```
+docker build . -t alfa_web-app
+```
