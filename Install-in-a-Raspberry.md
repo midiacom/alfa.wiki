@@ -11,3 +11,17 @@ after install the docker-compose using pip
 ```
 sudo pip install docker-compose
 ```
+
+# MongoDB
+
+In docker-compose.yml file you will need to change the image of MongoDB. Instead of 
+
+```
+image: mongo
+```
+
+use 
+
+```
+image: andresvidal/rpi3-mongodb3
+```
