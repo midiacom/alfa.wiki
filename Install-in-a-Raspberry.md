@@ -1,1 +1,1 @@
-If you are running ALFA inside a armv7l to install docker-compose use the alternative install Alternative Install Options
+If you are running ALFA inside a armv7l to install docker-compose use the Alternative Install Options
