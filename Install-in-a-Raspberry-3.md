@@ -1,18 +1,16 @@
-To simplify the process run everything as root!
+**To simplify the process run everything as root!**
 
-If you are running ALFA inside a Raspberry you will need to install docker-compose using the alternative pip install method.
+Follow the steps of the default installation described in the projection description page.
 
-Before proceed install libffi-dev as a dependency 
+## docker-compose
 
-```
-sudo pip install docker-compose
-```
-
-after install the docker-compose using pip
+You will need to install docker-compose using the alternative pip install method. Before proceed install libffi-dev as a dependency 
 
 ```
 sudo pip install docker-compose
 ```
+
+For more information see: https://docs.docker.com/compose/install/#install-using-pip
 
 ## MongoDB
 
@@ -30,7 +28,12 @@ image: andresvidal/rpi3-mongodb3
 
 ## Web-app
 
-You will need to change the .env file to the ip of your raspberry in the network.
+You will need to change the .env file to the IP of your raspberry in the network. In my case the Raspeberry's IP was 192.168.0.105
+
+```
+VUE_APP_MY_URL_API = 'http://192.168.0.105:3000'
+VUE_APP_MY_URL_APP = 'http://192.168.0.105:8080'
+```
 
 after change the .env file runs
 
