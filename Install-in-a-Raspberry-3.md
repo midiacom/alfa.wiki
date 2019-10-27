@@ -1,6 +1,6 @@
 **To simplify the process run everything as root!**
 
-Follow the steps of the default installation described in the projection description page.
+Follow the steps of the default installation described in the project description page.
 
 ## docker-compose
 
