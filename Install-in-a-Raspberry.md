@@ -12,7 +12,7 @@ after install the docker-compose using pip
 sudo pip install docker-compose
 ```
 
-# MongoDB
+## MongoDB
 
 In docker-compose.yml file you will need to change the image of MongoDB. Instead of 
 
@@ -24,4 +24,15 @@ use
 
 ```
 image: andresvidal/rpi3-mongodb3
+```
+
+## Web-app
+
+You will need to change the .env file to the ip of your raspberry in the network.
+
+after change the .env file runs
+
+```
+sudo npm run build
+docker build .
 ```
