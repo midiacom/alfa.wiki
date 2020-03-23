@@ -7,3 +7,8 @@ https://www.google.com/search?q=connect+multiple+docker+host&oq=connect+multiple
 ```
 docker swarm init
 ```
+
+2 - Copy the join command and run it inside each Edge Node that will run your VMS
+```
+docker swarm join --token SWMTKN-1-2keeu7dw10oe4ou8wehslivxg3fmj692q32h9md4fquzatj3y3-2vxcjib0z1cbgktked6ynkjvu 192.168.0.104:2377
+```
