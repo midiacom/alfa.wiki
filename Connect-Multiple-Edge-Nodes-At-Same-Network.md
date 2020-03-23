@@ -16,3 +16,5 @@ docker swarm join --token SWMTKN-1-2keeu7dw10oe4ou8wehslivxg3fmj692q32h9md4fquza
 ```
 docker network create -d overlay swarm_network
 ```
+
+docker run --network alfa_swarm_network -it --rm alpine /bin/ash
