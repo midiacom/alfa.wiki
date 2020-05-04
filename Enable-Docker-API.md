@@ -12,10 +12,7 @@ battisti@s1:~$ systemctl status snap.docker.dockerd.service
      Memory: 215.2M
      CGroup: /system.slice/snap.docker.dockerd.service
              ├─2100 dockerd -G docker --exec-root=/var/snap/docker/423/run/docker --data-root=/var/snap/docker/common/var-lib-d>
-             └─2173 containerd --config /var/snap/docker/423/run/docker/containerd/containerd.toml --log-level error
-
-May 04 14:50:24 s1 systemd[1]: Started Service for snap application docker.dockerd.
-
+             └─2173 containerd --config /var/snap/docker/423/run/docker/containerd/containerd.toml --log-level 
 ```
 
 Just looked inside this file looking for the ExecStart directive. It was there.
@@ -24,4 +21,4 @@ So just had to add -H tcp://0.0.0.0:2375 -H unix:///var/run/docker.sock to that 
 
 ExecStart=/usr/bin/snap run docker.dockerd -H tcp://0.0.0.0:2375 -H unix:///var/run/docker.sock
 
-Rebooted. Works.
+Rebooted the machine.
