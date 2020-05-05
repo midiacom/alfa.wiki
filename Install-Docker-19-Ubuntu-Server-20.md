@@ -1,5 +1,7 @@
 1- Install Docker
-```sudo apt install docker.io``
+```
+sudo apt install docker.io
+```
 
 2 - Enable Docker in Startup 
 ```
