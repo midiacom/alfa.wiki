@@ -1,4 +1,4 @@
-To use cAdvisor 
+cAdvisor is a great tool to analyze the status of containers. To use cAdvisor follow the above steps.
 
 1 - To get the image
 ```
