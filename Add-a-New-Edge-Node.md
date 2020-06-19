@@ -13,3 +13,8 @@ docker node ls
 ```
 
 5. Get the id and in the web api create the new edge node
+
+6. Open the port 2375 in the new node. If ubuntu you can run 
+```
+sudo ufw allow 2222
+```
