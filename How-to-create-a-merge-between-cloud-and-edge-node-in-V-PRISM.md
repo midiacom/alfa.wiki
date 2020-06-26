@@ -4,6 +4,9 @@ If the edge node do not has a valid ip you can
 
 `
 docker swarm init 
+`
+
+`
 docker swarm join-token worker
 `
 
