@@ -9,6 +9,11 @@
 # Steps 
 
 * Clone the repository 
+* Enable Docker Swarm
+```shell
+sudo docker swarm init
+```
+
 * Run the commands
 ```shell
 cd alfa
