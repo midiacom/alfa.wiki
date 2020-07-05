@@ -2,6 +2,8 @@
 
 * Root acess 
 * npm installed
+* Docker
+* Docker-compose
 * HTTP API Docker enabled
 
 # Steps 
